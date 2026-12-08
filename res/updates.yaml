@@ -128,6 +128,11 @@ SafeModeHashes:
     # arch: steamrt64
     # auto-added by watch-steam.yml (x86-64 job) 2026-12-03: feed derived CLEAN + self-test PASS (steam_client_steamdeck_publicbeta_steamrt64 1796257707)
     - d6c78e09b794aac30971ffaf855668cbbe57171ef7d257162f60be1cc3a2c094
+    # steam_version: 1796754395
+    # caps: shader=ok reconcile=ok gmrc=ok
+    # arch: steamrt64
+    # auto-added by watch-steam.yml (x86-64 job) 2026-12-08: feed derived CLEAN + self-test PASS (steam_client_steamdeck_publicbeta_steamrt64 1796754395)
+    - c91e8fbf6ef20632c2c519be3172f41187c990f49d31b031f0be1d744b249676
   20260611150000:
     - 64b86a11264c1f51e5573a7c25f7862d550622fab7595d89d511f8053b6217d9
     - 27edb4221f6f9a20ac56bf4e0c01e323d6f6f7cf1f874b1c99b64bc65e772b35
