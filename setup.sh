@@ -67,12 +67,16 @@ LL_SO_URL="${LUMALINUX_SO_URL:-https://github.com/${REPO}/releases/latest/downlo
 # both channels. Releases before v0.22.5 do not carry it: optional download.
 LL64_SO_NAME="liblumalinux-x86_64.so"
 LL64_SO_URL="${LUMALINUX64_SO_URL:-https://github.com/${REPO}/releases/latest/download/${LL64_SO_NAME}}"
-# SLSsteam's release asset was renamed upstream: the single `SLSsteam-Any.7z`
-# became per-variant `SLSsteam-Any-release.7z` / `-debug.7z` (AceSLS 6a06652,
-# first published in the 20260819131545 release). We want the plain release
-# build. Both names are tried, newest first, so older pinned releases still
-# resolve. Filled in by resolve_slssteam_asset() at fetch time.
-SLS_7Z_ASSETS=("SLSsteam-Any-release.7z" "SLSsteam-Any.7z")
+# SLSsteam's release asset was renamed upstream, twice: the single
+# `SLSsteam-Any.7z` became per-variant `SLSsteam-Any-release.7z` / `-debug.7z`
+# (AceSLS 6a06652, first published in the 20260819131545 release), and that
+# became per-architecture `SLSsteam-x86_64-Any-release.7z` (make-release.sh,
+# first published in the 20261202213223 release; `-AArch64-` and an Arch
+# package sit next to it, and there is no 32-bit build). We want the plain
+# x86_64 release build. All three names are tried, newest first, so the pinned
+# 32-bit release (SLS32_TAG, old name) still resolves. Filled in by
+# resolve_slssteam_asset() at fetch time.
+SLS_7Z_ASSETS=("SLSsteam-x86_64-Any-release.7z" "SLSsteam-Any-release.7z" "SLSsteam-Any.7z")
 SLS_7Z_URL=""
 SLS_TAG=""
 # Two Steam clients coexist for a while (32-bit ubuntu12_32 on stable, 64-bit
